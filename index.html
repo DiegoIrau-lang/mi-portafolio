@@ -7,6 +7,8 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <div class="contenedor-limitado" style="height: 100vh; position: relative;">
     <header class="site-header">
         <nav class="main-nav">
             <span class="logo">DI</span>
@@ -17,6 +19,7 @@
             </ul>
         </nav>
     </header>
+    
 
     <main>
         <section id="hero" class="hero">
@@ -28,6 +31,36 @@
             <h2>Sobre mí</h2>
             <p>Aprendo desarrollo web con HTML, CSS, JavaScript y React</p>
         </section>
+
+    </div>
+
+        <section id="skills" class="section-block"> 
+            <h2>Habilidades</h2>
+            <ul class="skills-list">
+                <li class="skill-badge">HTML</li>
+                <li class="skill-badge">CSS</li>
+                <li class="skill-badge">JavaScript</li>
+                <li class="skill-badge">React</li>
+            </ul>
+        </section>
+
+        <article class="card">
+            <div class="card-image">
+                <img src="fotos/787f3571ea47f6d02386594b19ca635e.jpg" alt="Imagen del proyecto">
+            </div>
+            
+            <div class="card-content">
+                <h3 class="card-title">Título del Proyecto</h3>
+                <p class="card-description">
+                    Esta descripción puede ser corta o muy larga, pero los botones de abajo siempre se mantendrán en el fondo de la tarjeta gracias a Flexbox.
+                </p>
+            </div>
+        
+            <div class="card-footer">
+                <button class="btn primary">Ver Proyecto</button>
+                <button class="btn secondary">Repositorio</button>
+            </div>
+        </article>
 
         <section id="proyectos" class="section-block">
             <h2>Proyectos</h2>
